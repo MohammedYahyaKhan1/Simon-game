@@ -20,6 +20,6 @@ If the player selects the wrong color, the game displays the final score, shows 
 
 * HTML
 * CSS
-* JavaScript
+* JavaScript.
 
 This project helped me practice **JavaScript DOM manipulation, event listeners, arrays, functions, random number generation, and game logic**.
